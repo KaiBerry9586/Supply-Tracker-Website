@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/log-supplies",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}
